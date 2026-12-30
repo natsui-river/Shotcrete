@@ -1,0 +1,33 @@
+# Shotcrete - Définitions des messages en français
+
+lang-version: 3
+
+plugin:
+  enabled: "Shotcrete a été activé."
+  disabled: "Shotcrete a été désactivé."
+
+toggle:
+  enabled:           "&aShotcrete activé. Le sable et le gravier ne tomberont plus."
+  disabled:          "&cShotcrete désactivé. Le sable et le gravier tomberont normalement."
+  advanced_enabled:  "&aShotcrete mode avancé activé. Le sable, le gravier, les enclumes, l'œuf de dragon, la poudre de béton et les échafaudages ne tomberont plus."
+  advanced_disabled: "&cShotcrete mode avancé désactivé. Les blocs tomberont normalement."
+
+lang:
+  set:      "&aLangue définie : &f{locale}"
+  reset:    "&aLangue réinitialisée en détection automatique."
+  invalid:  "&cLangue non prise en charge : &f{locale}"
+  usage:    "&eUtilisation : /shotcrete lang <code|reset>"
+  list:     "&eLangues disponibles : &f{list}"
+  current: "&eLangue actuelle : &f{locale} &7({source})"
+  auto: "automatique"
+  manual: "manuelle"
+
+error:
+  specify_player: "&cVeuillez indiquer un joueur."
+  player_not_found: "&cJoueur introuvable : &f{player}"
+  no_permission: "&cVous n'avez pas la permission."
+  player_only: "&cCette commande ne peut être exécutée que par des joueurs."
+  unknown_sub: "&cSous-commande inconnue. Utilisation : /shotcrete [on|off|advanced|lang <code|reset>]"
+
+other:
+  set: "&aShotcrete de {player} réglé sur {mode}."

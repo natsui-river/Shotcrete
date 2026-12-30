@@ -1,0 +1,7 @@
+# Shotcrete Plugin Configuration
+
+# Language setting
+# Supported: ja, en, zh, es, pt, ru, de, fr, ko
+# Set to "auto" to detect from the server's JVM locale automatically.
+# Players can override this individually with: /shotcrete lang <code>
+language: auto

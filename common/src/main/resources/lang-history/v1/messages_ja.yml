@@ -1,0 +1,24 @@
+# Shotcrete - 日本語メッセージ定義
+
+lang-version: 1
+
+plugin:
+  enabled: "Shotcreteが有効になりました。"
+  disabled: "Shotcreteが無効になりました。"
+
+toggle:
+  enabled:           "&aShotcreteを有効にしました。砂・砂利の落下を防止します。"
+  disabled:          "&cShotcreteを無効にしました。砂・砂利は通常通り落下します。"
+  advanced_enabled:  "&aShotcrete advancedを有効にしました。砂・砂利に加え、金床・ドラゴンの卵・コンクリートパウダー・足場の落下を防止します。"
+  advanced_disabled: "&cShotcrete advancedを無効にしました。ブロックは通常通り落下します。"
+
+lang:
+  set:      "&a言語を設定しました: &f{locale}"
+  reset:    "&a言語を自動検出にリセットしました。"
+  invalid:  "&cサポートされていない言語です: &f{locale}"
+  usage:    "&e使い方: /shotcrete lang <言語コード|reset>"
+  list:     "&e利用可能な言語: &fja, en, zh, ko, es, pt, ru, de, fr"
+
+error:
+  player_only: "&cこのコマンドはプレイヤーのみ実行できます。"
+  unknown_sub: "&c不明なサブコマンドです。使い方: /shotcrete [advanced|lang <言語コード|reset>]"

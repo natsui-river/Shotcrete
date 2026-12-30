@@ -1,0 +1,24 @@
+# Shotcrete - English message definitions
+
+lang-version: 1
+
+plugin:
+  enabled: "Shotcrete has been enabled."
+  disabled: "Shotcrete has been disabled."
+
+toggle:
+  enabled:           "&aShotcrete enabled. Sand and gravel will no longer fall."
+  disabled:          "&cShotcrete disabled. Sand and gravel will fall normally."
+  advanced_enabled:  "&aShotcrete advanced enabled. Sand, gravel, anvils, dragon eggs, concrete powder, and scaffolding will no longer fall."
+  advanced_disabled: "&cShotcrete advanced disabled. Blocks will fall normally."
+
+lang:
+  set:      "&aLanguage set to: &f{locale}"
+  reset:    "&aLanguage reset to automatic detection."
+  invalid:  "&cUnsupported language: &f{locale}"
+  usage:    "&eUsage: /shotcrete lang <code|reset>"
+  list:     "&eAvailable languages: &fja, en, zh, ko, es, pt, ru, de, fr"
+
+error:
+  player_only: "&cThis command can only be used by players."
+  unknown_sub: "&cUnknown subcommand. Usage: /shotcrete [advanced|lang <code|reset>]"
