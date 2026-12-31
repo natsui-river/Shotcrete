@@ -1,6 +1,6 @@
 # Shotcrete - 中文（简体）消息定义
 
-lang-version: 3
+lang-version: 4
 
 plugin:
   enabled: "Shotcrete 已启用。"

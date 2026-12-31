@@ -12,19 +12,18 @@ public final class LocaleResolver {
                                  String jvmLocale, Predicate<String> supported) {
         if (manual != null) return manual;
 
-        String client = languageCode(clientLocale);
+        String client = LocaleCodes.normalize(clientLocale);
         if (supported.test(client)) return client;
 
-        if (!"auto".equalsIgnoreCase(serverLocale) && supported.test(serverLocale)) return serverLocale;
+        if (!"auto".equalsIgnoreCase(serverLocale)) {
+            if (supported.test(serverLocale)) return serverLocale;
+            String server = LocaleCodes.normalize(serverLocale);
+            if (supported.test(server)) return server;
+        }
 
-        if (supported.test(jvmLocale)) return jvmLocale;
+        String jvm = LocaleCodes.normalize(jvmLocale);
+        if (supported.test(jvm)) return jvm;
 
         return "en";
-    }
-
-    /** "ja_jp" などから "ja" を取り出す */
-    private static String languageCode(String locale) {
-        if (locale == null || locale.isEmpty()) return "";
-        return locale.split("[_\\-]")[0].toLowerCase();
     }
 }

@@ -7,7 +7,7 @@
     <parent>
         <groupId>ohiro.nest</groupId>
         <artifactId>shotcrete-parent</artifactId>
-        <version>1.3.2</version>
+        <version>1.3.3</version>
     </parent>
 
     <artifactId>shotcrete-common</artifactId>

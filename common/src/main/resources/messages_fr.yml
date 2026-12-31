@@ -1,6 +1,6 @@
 # Shotcrete - Définitions des messages en français
 
-lang-version: 3
+lang-version: 4
 
 plugin:
   enabled: "Shotcrete a été activé."
@@ -9,8 +9,8 @@ plugin:
 toggle:
   enabled:           "&aShotcrete activé. Le sable et le gravier ne tomberont plus."
   disabled:          "&cShotcrete désactivé. Le sable et le gravier tomberont normalement."
-  advanced_enabled:  "&aShotcrete mode avancé activé. Le sable, le gravier, les enclumes, l'œuf de dragon, la poudre de béton et les échafaudages ne tomberont plus."
-  advanced_disabled: "&cShotcrete mode avancé désactivé. Les blocs tomberont normalement."
+  advanced_enabled:  "&aMode avancé de Shotcrete activé. Le sable, le gravier, les enclumes, l'œuf de dragon, la poudre de béton et les échafaudages ne tomberont plus."
+  advanced_disabled: "&cMode avancé de Shotcrete désactivé. Les blocs tomberont normalement."
 
 lang:
   set:      "&aLangue définie : &f{locale}"

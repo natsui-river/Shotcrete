@@ -1,6 +1,6 @@
 # Shotcrete - 한국어 메시지 정의
 
-lang-version: 3
+lang-version: 4
 
 plugin:
   enabled: "Shotcrete가 활성화되었습니다."
@@ -9,7 +9,7 @@ plugin:
 toggle:
   enabled:           "&aShotcrete가 활성화되었습니다. 모래와 자갈이 더 이상 떨어지지 않습니다."
   disabled:          "&cShotcrete가 비활성화되었습니다. 모래와 자갈이 정상적으로 떨어집니다."
-  advanced_enabled:  "&aShotcrete 고급 모드가 활성화되었습니다. 모래, 자갈, 모루, 드래곤 알, 콘크리트 파우더, 비계가 더 이상 떨어지지 않습니다."
+  advanced_enabled:  "&aShotcrete 고급 모드가 활성화되었습니다. 모래, 자갈, 모루, 드래곤 알, 콘크리트 가루, 비계가 더 이상 떨어지지 않습니다."
   advanced_disabled: "&cShotcrete 고급 모드가 비활성화되었습니다. 블록이 정상적으로 떨어집니다."
 
 lang:

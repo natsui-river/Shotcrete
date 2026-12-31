@@ -1,0 +1,33 @@
+# Shotcrete - Bahasa Indonesia
+
+lang-version: 4
+
+plugin:
+  enabled: "Shotcrete telah diaktifkan."
+  disabled: "Shotcrete telah dinonaktifkan."
+
+toggle:
+  enabled:           "&aShotcrete diaktifkan. Pasir dan kerikil tidak akan jatuh lagi."
+  disabled:          "&cShotcrete dinonaktifkan. Pasir dan kerikil akan jatuh seperti biasa."
+  advanced_enabled:  "&aShotcrete lanjutan diaktifkan. Pasir, kerikil, paron, telur naga, semen, dan perancah tidak akan jatuh lagi."
+  advanced_disabled: "&cShotcrete lanjutan dinonaktifkan. Blok akan jatuh seperti biasa."
+
+lang:
+  set:      "&aBahasa diatur ke: &f{locale}"
+  reset:    "&aBahasa dikembalikan ke deteksi otomatis."
+  invalid:  "&cBahasa tidak didukung: &f{locale}"
+  usage:    "&ePenggunaan: /shotcrete lang <kode|reset>"
+  list:     "&eBahasa yang tersedia: &f{list}"
+  current: "&eBahasa saat ini: &f{locale} &7({source})"
+  auto: "otomatis"
+  manual: "manual"
+
+error:
+  specify_player: "&cHarap tentukan pemain."
+  player_not_found: "&cPemain tidak ditemukan: &f{player}"
+  no_permission: "&cAnda tidak memiliki izin."
+  player_only: "&cPerintah ini hanya dapat digunakan oleh pemain."
+  unknown_sub: "&cSubperintah tidak dikenal. Penggunaan: /shotcrete [on|off|advanced|lang <kode|reset>]"
+
+other:
+  set: "&aShotcrete untuk {player} diatur ke {mode}."

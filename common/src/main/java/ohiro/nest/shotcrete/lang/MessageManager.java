@@ -60,8 +60,9 @@ public class MessageManager {
     /** サーバーの言語を設定する。"auto" は JVM のロケールを使う */
     public void loadServer(String configured) {
         boolean auto = configured == null || "auto".equalsIgnoreCase(configured);
-        String locale = auto ? java.util.Locale.getDefault().getLanguage()
+        String locale = auto ? LocaleCodes.normalize(java.util.Locale.getDefault().toString())
                 : configured.toLowerCase(java.util.Locale.ROOT);
+        if (!isSupported(locale)) locale = LocaleCodes.normalize(locale);
         if (!load(locale)) {
             if (!auto) {
                 platform.logger().warning("Unsupported language '" + configured

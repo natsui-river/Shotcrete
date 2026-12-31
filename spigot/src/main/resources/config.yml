@@ -1,7 +1,9 @@
 # Shotcrete Plugin Configuration
 
 # Language setting
-# Supported: ja, en, zh, es, pt, ru, de, fr, ko
+# Supported: bg, cs, da, de, el, en, es, et, fi, fr, ga, hr, hu, id, is, it, ja, ko, lt,
+#            lv, mt, nl, no, pl, pt, ro, ru, sk, sl, sr, sv, th, tr, uk, vi, zh, zh_tw
+# Write Norwegian with quotes: "no"
 # Set to "auto" to detect from the server's JVM locale automatically.
 # Players can override this individually with: /shotcrete lang <code>
 language: auto

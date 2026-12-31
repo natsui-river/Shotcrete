@@ -49,7 +49,7 @@ public class PlayerLocaleManager {
                 store.get(player.uuid()),
                 player.locale(),
                 configuredLanguage.get(),
-                java.util.Locale.getDefault().getLanguage(),
+                java.util.Locale.getDefault().toString(),
                 messages::isSupported);
     }
 

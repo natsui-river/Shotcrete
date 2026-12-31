@@ -1,0 +1,33 @@
+# Shotcrete - Italiano
+
+lang-version: 4
+
+plugin:
+  enabled: "Shotcrete è stato abilitato."
+  disabled: "Shotcrete è stato disabilitato."
+
+toggle:
+  enabled:           "&aShotcrete attivato. Sabbia e ghiaia non cadranno più."
+  disabled:          "&cShotcrete disattivato. Sabbia e ghiaia cadranno normalmente."
+  advanced_enabled:  "&aShotcrete avanzato attivato. Sabbia, ghiaia, incudini, uova di drago, polvere di calcestruzzo e impalcature non cadranno più."
+  advanced_disabled: "&cShotcrete avanzato disattivato. I blocchi cadranno normalmente."
+
+lang:
+  set:      "&aLingua impostata su: &f{locale}"
+  reset:    "&aLingua ripristinata al rilevamento automatico."
+  invalid:  "&cLingua non supportata: &f{locale}"
+  usage:    "&eUso: /shotcrete lang <codice|reset>"
+  list:     "&eLingue disponibili: &f{list}"
+  current: "&eLingua attuale: &f{locale} &7({source})"
+  auto: "automatica"
+  manual: "manuale"
+
+error:
+  specify_player: "&cSpecifica un giocatore."
+  player_not_found: "&cGiocatore non trovato: &f{player}"
+  no_permission: "&cNon hai il permesso."
+  player_only: "&cQuesto comando può essere usato solo dai giocatori."
+  unknown_sub: "&cSottocomando sconosciuto. Uso: /shotcrete [on|off|advanced|lang <codice|reset>]"
+
+other:
+  set: "&aShotcrete per {player} impostato su {mode}."

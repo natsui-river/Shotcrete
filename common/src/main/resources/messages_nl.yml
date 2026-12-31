@@ -1,0 +1,33 @@
+# Shotcrete - Nederlands
+
+lang-version: 4
+
+plugin:
+  enabled: "Shotcrete is ingeschakeld."
+  disabled: "Shotcrete is uitgeschakeld."
+
+toggle:
+  enabled:           "&aShotcrete ingeschakeld. Zand en grind vallen niet meer."
+  disabled:          "&cShotcrete uitgeschakeld. Zand en grind vallen weer normaal."
+  advanced_enabled:  "&aGeavanceerde Shotcrete ingeschakeld. Zand, grind, aambeelden, drakeneieren, cement en steigers vallen niet meer."
+  advanced_disabled: "&cGeavanceerde Shotcrete uitgeschakeld. Blokken vallen weer normaal."
+
+lang:
+  set:      "&aTaal ingesteld op: &f{locale}"
+  reset:    "&aTaal teruggezet naar automatische detectie."
+  invalid:  "&cNiet-ondersteunde taal: &f{locale}"
+  usage:    "&eGebruik: /shotcrete lang <code|reset>"
+  list:     "&eBeschikbare talen: &f{list}"
+  current: "&eHuidige taal: &f{locale} &7({source})"
+  auto: "automatisch"
+  manual: "handmatig"
+
+error:
+  specify_player: "&cGeef een speler op."
+  player_not_found: "&cSpeler niet gevonden: &f{player}"
+  no_permission: "&cJe hebt geen toestemming."
+  player_only: "&cDit commando kan alleen door spelers worden gebruikt."
+  unknown_sub: "&cOnbekend subcommando. Gebruik: /shotcrete [on|off|advanced|lang <code|reset>]"
+
+other:
+  set: "&aShotcrete voor {player} is ingesteld op {mode}."

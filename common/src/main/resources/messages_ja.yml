@@ -1,6 +1,6 @@
 # Shotcrete - 日本語メッセージ定義
 
-lang-version: 3
+lang-version: 4
 
 plugin:
   enabled: "Shotcreteが有効になりました。"

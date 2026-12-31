@@ -1,6 +1,6 @@
 # Shotcrete - English message definitions
 
-lang-version: 3
+lang-version: 4
 
 plugin:
   enabled: "Shotcrete has been enabled."

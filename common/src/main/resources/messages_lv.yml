@@ -1,0 +1,33 @@
+# Shotcrete - Latviešu
+
+lang-version: 4
+
+plugin:
+  enabled: "Shotcrete ir ieslēgts."
+  disabled: "Shotcrete ir izslēgts."
+
+toggle:
+  enabled:           "&aShotcrete ieslēgts. Smiltis un grants vairs nekritīs."
+  disabled:          "&cShotcrete izslēgts. Smiltis un grants kritīs kā parasti."
+  advanced_enabled:  "&aPaplašinātais Shotcrete ieslēgts. Smiltis, grants, laktas, pūķa olas, betona pulveris un sastatnes vairs nekritīs."
+  advanced_disabled: "&cPaplašinātais Shotcrete izslēgts. Bloki kritīs kā parasti."
+
+lang:
+  set:      "&aValoda iestatīta: &f{locale}"
+  reset:    "&aAtjaunota automātiska valodas noteikšana."
+  invalid:  "&cNeatbalstīta valoda: &f{locale}"
+  usage:    "&eLietošana: /shotcrete lang <kods|reset>"
+  list:     "&ePieejamās valodas: &f{list}"
+  current: "&ePašreizējā valoda: &f{locale} &7({source})"
+  auto: "automātiski"
+  manual: "manuāli"
+
+error:
+  specify_player: "&cNorādiet spēlētāju."
+  player_not_found: "&cSpēlētājs nav atrasts: &f{player}"
+  no_permission: "&cJums nav atļaujas."
+  player_only: "&cŠo komandu var izmantot tikai spēlētāji."
+  unknown_sub: "&cNezināma apakškomanda. Lietošana: /shotcrete [on|off|advanced|lang <kods|reset>]"
+
+other:
+  set: "&aSpēlētājam {player} Shotcrete iestatīts: {mode}."

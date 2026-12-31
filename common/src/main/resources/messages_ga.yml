@@ -1,0 +1,33 @@
+# Shotcrete - Gaeilge
+
+lang-version: 4
+
+plugin:
+  enabled: "Cumasaíodh Shotcrete."
+  disabled: "Díchumasaíodh Shotcrete."
+
+toggle:
+  enabled:           "&aCumasaíodh Shotcrete. Ní thitfidh gaineamh ná gairbhéal a thuilleadh."
+  disabled:          "&cDíchumasaíodh Shotcrete. Titfidh gaineamh agus gairbhéal mar is gnách."
+  advanced_enabled:  "&aCumasaíodh ardmhód Shotcrete. Ní thitfidh gaineamh, gairbhéal, inneoineacha, uibheacha dragain, púdar coincréite ná scafall a thuilleadh."
+  advanced_disabled: "&cDíchumasaíodh ardmhód Shotcrete. Titfidh bloic mar is gnách."
+
+lang:
+  set:      "&aSocraíodh an teanga go: &f{locale}"
+  reset:    "&aAthshocraíodh an teanga go braith uathoibríoch."
+  invalid:  "&cTeanga nach dtacaítear léi: &f{locale}"
+  usage:    "&eÚsáid: /shotcrete lang <cód|reset>"
+  list:     "&eTeangacha ar fáil: &f{list}"
+  current: "&eTeanga reatha: &f{locale} &7({source})"
+  auto: "uathoibríoch"
+  manual: "de láimh"
+
+error:
+  specify_player: "&cSonraigh imreoir."
+  player_not_found: "&cNíor aimsíodh an t-imreoir: &f{player}"
+  no_permission: "&cNíl cead agat."
+  player_only: "&cNí féidir ach le himreoirí an t-ordú seo a úsáid."
+  unknown_sub: "&cFo-ordú anaithnid. Úsáid: /shotcrete [on|off|advanced|lang <cód|reset>]"
+
+other:
+  set: "&aSocraíodh Shotcrete do {player} go {mode}."

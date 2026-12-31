@@ -1,0 +1,33 @@
+# Shotcrete - Српски
+
+lang-version: 4
+
+plugin:
+  enabled: "Shotcrete је омогућен."
+  disabled: "Shotcrete је онемогућен."
+
+toggle:
+  enabled:           "&aShotcrete је омогућен. Песак и шљунак више неће падати."
+  disabled:          "&cShotcrete је онемогућен. Песак и шљунак ће падати нормално."
+  advanced_enabled:  "&aНапредни Shotcrete је омогућен. Песак, шљунак, наковњи, змајева јаја, бетон у праху и скеле више неће падати."
+  advanced_disabled: "&cНапредни Shotcrete је онемогућен. Блокови ће падати нормално."
+
+lang:
+  set:      "&aЈезик је постављен на: &f{locale}"
+  reset:    "&aЈезик је враћен на аутоматско препознавање."
+  invalid:  "&cНеподржан језик: &f{locale}"
+  usage:    "&eУпотреба: /shotcrete lang <код|reset>"
+  list:     "&eДоступни језици: &f{list}"
+  current: "&eТренутни језик: &f{locale} &7({source})"
+  auto: "аутоматски"
+  manual: "ручно"
+
+error:
+  specify_player: "&cНаведите играча."
+  player_not_found: "&cИграч није пронађен: &f{player}"
+  no_permission: "&cНемате дозволу."
+  player_only: "&cОву команду могу да користе само играчи."
+  unknown_sub: "&cНепозната поткоманда. Употреба: /shotcrete [on|off|advanced|lang <код|reset>]"
+
+other:
+  set: "&aShotcrete за играча {player} је постављен на {mode}."

@@ -1,0 +1,33 @@
+# Shotcrete - Čeština
+
+lang-version: 4
+
+plugin:
+  enabled: "Plugin Shotcrete byl zapnut."
+  disabled: "Plugin Shotcrete byl vypnut."
+
+toggle:
+  enabled:           "&aShotcrete zapnut. Písek a štěrk už nebudou padat."
+  disabled:          "&cShotcrete vypnut. Písek a štěrk budou padat normálně."
+  advanced_enabled:  "&aPokročilý Shotcrete zapnut. Písek, štěrk, kovadliny, dračí vejce, cement a lešení už nebudou padat."
+  advanced_disabled: "&cPokročilý Shotcrete vypnut. Bloky budou padat normálně."
+
+lang:
+  set:      "&aJazyk nastaven na: &f{locale}"
+  reset:    "&aJazyk byl vrácen na automatickou detekci."
+  invalid:  "&cNepodporovaný jazyk: &f{locale}"
+  usage:    "&ePoužití: /shotcrete lang <kód|reset>"
+  list:     "&eDostupné jazyky: &f{list}"
+  current: "&eAktuální jazyk: &f{locale} &7({source})"
+  auto: "automaticky"
+  manual: "ručně"
+
+error:
+  specify_player: "&cZadejte hráče."
+  player_not_found: "&cHráč nebyl nalezen: &f{player}"
+  no_permission: "&cNemáte oprávnění."
+  player_only: "&cTento příkaz mohou používat pouze hráči."
+  unknown_sub: "&cNeznámý podpříkaz. Použití: /shotcrete [on|off|advanced|lang <kód|reset>]"
+
+other:
+  set: "&aShotcrete pro hráče {player} nastaven na {mode}."

@@ -1,0 +1,33 @@
+# Shotcrete - Tiếng Việt
+
+lang-version: 4
+
+plugin:
+  enabled: "Đã bật Shotcrete."
+  disabled: "Đã tắt Shotcrete."
+
+toggle:
+  enabled:           "&aĐã bật Shotcrete. Cát và sỏi sẽ không rơi nữa."
+  disabled:          "&cĐã tắt Shotcrete. Cát và sỏi sẽ rơi bình thường."
+  advanced_enabled:  "&aĐã bật Shotcrete nâng cao. Cát, sỏi, đe, trứng rồng, bột bê tông và giàn giáo sẽ không rơi nữa."
+  advanced_disabled: "&cĐã tắt Shotcrete nâng cao. Các khối sẽ rơi bình thường."
+
+lang:
+  set:      "&aĐã đặt ngôn ngữ: &f{locale}"
+  reset:    "&aĐã đặt lại ngôn ngữ về tự động nhận diện."
+  invalid:  "&cNgôn ngữ không được hỗ trợ: &f{locale}"
+  usage:    "&eCách dùng: /shotcrete lang <mã|reset>"
+  list:     "&eNgôn ngữ hiện có: &f{list}"
+  current: "&eNgôn ngữ hiện tại: &f{locale} &7({source})"
+  auto: "tự động"
+  manual: "thủ công"
+
+error:
+  specify_player: "&cVui lòng chỉ định người chơi."
+  player_not_found: "&cKhông tìm thấy người chơi: &f{player}"
+  no_permission: "&cBạn không có quyền."
+  player_only: "&cChỉ người chơi mới dùng được lệnh này."
+  unknown_sub: "&cLệnh phụ không xác định. Cách dùng: /shotcrete [on|off|advanced|lang <mã|reset>]"
+
+other:
+  set: "&aĐã đặt Shotcrete của {player} thành {mode}."
