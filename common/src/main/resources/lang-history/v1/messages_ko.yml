@@ -1,24 +1,7 @@
-# Shotcrete - 한국어 메시지 정의
-
-lang-version: 1
-
-plugin:
-  enabled: "Shotcrete가 활성화되었습니다."
-  disabled: "Shotcrete가 비활성화되었습니다."
-
 toggle:
-  enabled:           "&aShotcrete가 활성화되었습니다. 모래와 자갈이 더 이상 떨어지지 않습니다."
-  disabled:          "&cShotcrete가 비활성화되었습니다. 모래와 자갈이 정상적으로 떨어집니다."
-  advanced_enabled:  "&aShotcrete 고급 모드가 활성화되었습니다. 모래, 자갈, 모루, 드래곤 알, 콘크리트 파우더, 비계가 더 이상 떨어지지 않습니다."
-  advanced_disabled: "&cShotcrete 고급 모드가 비활성화되었습니다. 블록이 정상적으로 떨어집니다."
-
+  advanced_enabled: "&aShotcrete 고급 모드가 활성화되었습니다. 모래, 자갈, 모루, 드래곤 알, 콘크리트 파우더, 비계가 더 이상 떨어지지 않습니다."
 lang:
-  set:      "&a언어가 설정되었습니다: &f{locale}"
-  reset:    "&a언어가 자동 감지로 초기화되었습니다."
-  invalid:  "&c지원되지 않는 언어입니다: &f{locale}"
-  usage:    "&e사용법: /shotcrete lang <코드|reset>"
-  list:     "&e사용 가능한 언어: &fja, en, zh, ko, es, pt, ru, de, fr"
-
+  list: "&e사용 가능한 언어: &fja, en, zh, ko, es, pt, ru, de, fr"
 error:
   player_only: "&c이 명령어는 플레이어만 사용할 수 있습니다."
   unknown_sub: "&c알 수 없는 서브커맨드입니다. 사용법: /shotcrete [advanced|lang <코드|reset>]"

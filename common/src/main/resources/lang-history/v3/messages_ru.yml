@@ -1,33 +1,3 @@
-# Shotcrete - Определение сообщений на русском языке
-
-lang-version: 3
-
-plugin:
-  enabled: "Shotcrete включён."
-  disabled: "Shotcrete отключён."
-
 toggle:
-  enabled:           "&aShotcrete включён. Песок и гравий больше не будут падать."
-  disabled:          "&cShotcrete отключён. Песок и гравий будут падать как обычно."
-  advanced_enabled:  "&aShotcrete расширенный режим включён. Песок, гравий, наковальни, яйцо дракона, порошок бетона и леса больше не будут падать."
+  advanced_enabled: "&aShotcrete расширенный режим включён. Песок, гравий, наковальни, яйцо дракона, порошок бетона и леса больше не будут падать."
   advanced_disabled: "&cShotcrete расширенный режим отключён. Блоки будут падать как обычно."
-
-lang:
-  set:      "&aЯзык установлен: &f{locale}"
-  reset:    "&aЯзык сброшен на автоопределение."
-  invalid:  "&cНеподдерживаемый язык: &f{locale}"
-  usage:    "&eИспользование: /shotcrete lang <код|reset>"
-  list:     "&eДоступные языки: &f{list}"
-  current: "&eТекущий язык: &f{locale} &7({source})"
-  auto: "авто"
-  manual: "вручную"
-
-error:
-  specify_player: "&cУкажите игрока."
-  player_not_found: "&cИгрок не найден: &f{player}"
-  no_permission: "&cНедостаточно прав."
-  player_only: "&cЭта команда доступна только игрокам."
-  unknown_sub: "&cНеизвестная подкоманда. Использование: /shotcrete [on|off|advanced|lang <код|reset>]"
-
-other:
-  set: "&aShotcrete для {player}: {mode}."

@@ -9,9 +9,10 @@ import java.util.List;
  * 現在の既定文に置き換える。管理者が書き換えた文は変更しない。
  *
  * 【メッセージを変更するときの手順】
- *   1. 変更前の messages_*.yml を resources/lang-history/vN/ にコピーする（N は変更前の lang-version）。
+ *   1. 文を変える項目だけ、変更前の文を resources/lang-history/vN/ に残す（N は変更前の lang-version）。
+ *      項目の追加だけなら何も残さない。
  *   2. messages_*.yml を編集して lang-version を 1 上げる。
- * Java 側の変更は不要。過去の版のフォルダは消さずに残す。
+ * Java 側の変更は不要。過去の版に残した文は消さない。
  */
 public final class LangMigration {
 
