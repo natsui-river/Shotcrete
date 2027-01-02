@@ -1,6 +1,6 @@
 # Shotcrete - Українська
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete увімкнено."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete для {player} встановлено: {mode}."
+
+reload:
+  done: "&aПерезавантажено."
+  failed: "&cНе вдалося прочитати {file}. Нічого не змінено."

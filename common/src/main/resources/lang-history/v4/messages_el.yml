@@ -1,0 +1,33 @@
+# Shotcrete - Ελληνικά
+
+lang-version: 4
+
+plugin:
+  enabled: "Το Shotcrete ενεργοποιήθηκε."
+  disabled: "Το Shotcrete απενεργοποιήθηκε."
+
+toggle:
+  enabled:           "&aΤο Shotcrete ενεργοποιήθηκε. Η άμμος και το χαλίκι δεν θα πέφτουν πλέον."
+  disabled:          "&cΤο Shotcrete απενεργοποιήθηκε. Η άμμος και το χαλίκι θα πέφτουν κανονικά."
+  advanced_enabled:  "&aΤο προηγμένο Shotcrete ενεργοποιήθηκε. Άμμος, χαλίκι, αμόνια, αυγά δράκου, σκόνη σκυροδέματος και σκαλωσιές δεν θα πέφτουν πλέον."
+  advanced_disabled: "&cΤο προηγμένο Shotcrete απενεργοποιήθηκε. Τα μπλοκ θα πέφτουν κανονικά."
+
+lang:
+  set:      "&aΗ γλώσσα ορίστηκε σε: &f{locale}"
+  reset:    "&aΗ γλώσσα επανήλθε στην αυτόματη ανίχνευση."
+  invalid:  "&cΜη υποστηριζόμενη γλώσσα: &f{locale}"
+  usage:    "&eΧρήση: /shotcrete lang <κωδικός|reset>"
+  list:     "&eΔιαθέσιμες γλώσσες: &f{list}"
+  current: "&eΤρέχουσα γλώσσα: &f{locale} &7({source})"
+  auto: "αυτόματα"
+  manual: "χειροκίνητα"
+
+error:
+  specify_player: "&cΟρίστε έναν παίκτη."
+  player_not_found: "&cΟ παίκτης δεν βρέθηκε: &f{player}"
+  no_permission: "&cΔεν έχετε άδεια."
+  player_only: "&cΑυτή η εντολή μπορεί να χρησιμοποιηθεί μόνο από παίκτες."
+  unknown_sub: "&cΆγνωστη υποεντολή. Χρήση: /shotcrete [on|off|advanced|lang <κωδικός|reset>]"
+
+other:
+  set: "&aΤο Shotcrete για τον {player} ορίστηκε σε {mode}."

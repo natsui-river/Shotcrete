@@ -1,6 +1,6 @@
 # Shotcrete - Definição de mensagens em português
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete foi ativado."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete de {player} definido como {mode}."
+
+reload:
+  done: "&aRecarregado."
+  failed: "&cNão foi possível ler {file}. Nada foi alterado."

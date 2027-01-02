@@ -1,6 +1,6 @@
 # Shotcrete - Bahasa Indonesia
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete telah diaktifkan."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete untuk {player} diatur ke {mode}."
+
+reload:
+  done: "&aBerhasil dimuat ulang."
+  failed: "&cTidak dapat membaca {file}. Tidak ada yang diubah."

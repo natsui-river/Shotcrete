@@ -1,6 +1,6 @@
 # Shotcrete - English message definitions
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete has been enabled."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aSet Shotcrete for {player} to {mode}."
+
+reload:
+  done: "&aReloaded."
+  failed: "&cCould not read {file}. Nothing was changed."

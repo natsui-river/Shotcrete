@@ -1,6 +1,6 @@
 # Shotcrete - Svenska
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete har aktiverats."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete för {player} har satts till {mode}."
+
+reload:
+  done: "&aOmladdad."
+  failed: "&cKunde inte läsa {file}. Inget ändrades."

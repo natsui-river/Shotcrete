@@ -1,6 +1,6 @@
 # Shotcrete - 中文（简体）消息定义
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete 已启用。"
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&a已将 {player} 的 Shotcrete 设为 {mode}。"
+
+reload:
+  done: "&a已重新加载。"
+  failed: "&c无法读取 {file}。未做任何更改。"

@@ -1,6 +1,6 @@
 # Shotcrete - Slovenčina
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Plugin Shotcrete bol zapnutý."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete pre hráča {player} nastavený na {mode}."
+
+reload:
+  done: "&aZnovu načítané."
+  failed: "&cSúbor {file} sa nedá prečítať. Nič sa nezmenilo."

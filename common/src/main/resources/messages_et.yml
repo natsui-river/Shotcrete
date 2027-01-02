@@ -1,6 +1,6 @@
 # Shotcrete - Eesti
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete on sisse lülitatud."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aMängija {player} Shotcrete'i olekuks määrati {mode}."
+
+reload:
+  done: "&aUuesti laaditud."
+  failed: "&cFaili {file} ei saanud lugeda. Midagi ei muudetud."

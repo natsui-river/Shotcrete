@@ -74,6 +74,12 @@ public class MessageManager {
         serverLocale = locale;
     }
 
+    public synchronized void reload(String configured) {
+        cache.clear();
+        fallback = null;
+        loadServer(configured);
+    }
+
     public String get(String locale, String key) {
         if (!load(locale)) locale = serverLocale;
         Messages messages = cache.get(locale);

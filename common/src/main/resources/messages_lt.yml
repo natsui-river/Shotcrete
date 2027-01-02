@@ -1,6 +1,6 @@
 # Shotcrete - Lietuvių
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete įjungtas."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aŽaidėjui {player} Shotcrete nustatyta: {mode}."
+
+reload:
+  done: "&aĮkelta iš naujo."
+  failed: "&cNepavyko perskaityti {file}. Niekas nepakeista."

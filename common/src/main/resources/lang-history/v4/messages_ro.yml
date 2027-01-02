@@ -1,0 +1,33 @@
+# Shotcrete - Română
+
+lang-version: 4
+
+plugin:
+  enabled: "Shotcrete a fost activat."
+  disabled: "Shotcrete a fost dezactivat."
+
+toggle:
+  enabled:           "&aShotcrete activat. Nisipul și pietrișul nu vor mai cădea."
+  disabled:          "&cShotcrete dezactivat. Nisipul și pietrișul vor cădea normal."
+  advanced_enabled:  "&aShotcrete avansat activat. Nisipul, pietrișul, nicovalele, ouăle de dragon, betonul uscat și schelele nu vor mai cădea."
+  advanced_disabled: "&cShotcrete avansat dezactivat. Blocurile vor cădea normal."
+
+lang:
+  set:      "&aLimba a fost setată la: &f{locale}"
+  reset:    "&aLimba a revenit la detectarea automată."
+  invalid:  "&cLimbă neacceptată: &f{locale}"
+  usage:    "&eUtilizare: /shotcrete lang <cod|reset>"
+  list:     "&eLimbi disponibile: &f{list}"
+  current: "&eLimba curentă: &f{locale} &7({source})"
+  auto: "automat"
+  manual: "manual"
+
+error:
+  specify_player: "&cSpecifică un jucător."
+  player_not_found: "&cJucătorul nu a fost găsit: &f{player}"
+  no_permission: "&cNu ai permisiunea."
+  player_only: "&cAceastă comandă poate fi folosită doar de jucători."
+  unknown_sub: "&cSubcomandă necunoscută. Utilizare: /shotcrete [on|off|advanced|lang <cod|reset>]"
+
+other:
+  set: "&aShotcrete pentru {player} a fost setat la {mode}."

@@ -1,0 +1,33 @@
+# Shotcrete - Türkçe
+
+lang-version: 4
+
+plugin:
+  enabled: "Shotcrete etkinleştirildi."
+  disabled: "Shotcrete devre dışı bırakıldı."
+
+toggle:
+  enabled:           "&aShotcrete etkinleştirildi. Kum ve çakıl artık düşmeyecek."
+  disabled:          "&cShotcrete devre dışı bırakıldı. Kum ve çakıl normal şekilde düşecek."
+  advanced_enabled:  "&aGelişmiş Shotcrete etkinleştirildi. Kum, çakıl, örsler, ejderha yumurtaları, çimento ve iskeleler artık düşmeyecek."
+  advanced_disabled: "&cGelişmiş Shotcrete devre dışı bırakıldı. Bloklar normal şekilde düşecek."
+
+lang:
+  set:      "&aDil ayarlandı: &f{locale}"
+  reset:    "&aDil otomatik algılamaya döndürüldü."
+  invalid:  "&cDesteklenmeyen dil: &f{locale}"
+  usage:    "&eKullanım: /shotcrete lang <kod|reset>"
+  list:     "&eKullanılabilir diller: &f{list}"
+  current: "&eGeçerli dil: &f{locale} &7({source})"
+  auto: "otomatik"
+  manual: "elle"
+
+error:
+  specify_player: "&cLütfen bir oyuncu belirtin."
+  player_not_found: "&cOyuncu bulunamadı: &f{player}"
+  no_permission: "&cBunun için izniniz yok."
+  player_only: "&cBu komutu yalnızca oyuncular kullanabilir."
+  unknown_sub: "&cBilinmeyen alt komut. Kullanım: /shotcrete [on|off|advanced|lang <kod|reset>]"
+
+other:
+  set: "&a{player} için Shotcrete {mode} olarak ayarlandı."

@@ -1,6 +1,6 @@
 # Shotcrete - Italiano
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete è stato abilitato."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete per {player} impostato su {mode}."
+
+reload:
+  done: "&aRicaricamento completato."
+  failed: "&cImpossibile leggere {file}. Non è stato modificato nulla."

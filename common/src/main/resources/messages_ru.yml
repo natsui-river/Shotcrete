@@ -1,6 +1,6 @@
 # Shotcrete - Определение сообщений на русском языке
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete включён."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete для {player}: {mode}."
+
+reload:
+  done: "&aПерезагрузка выполнена."
+  failed: "&cНе удалось прочитать {file}. Ничего не изменено."

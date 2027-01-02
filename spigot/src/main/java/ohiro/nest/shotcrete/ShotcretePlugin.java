@@ -1,5 +1,7 @@
 package ohiro.nest.shotcrete;
 
+import java.io.IOException;
+import java.io.File;
 import ohiro.nest.shotcrete.api.ShotcreteAPI;
 import ohiro.nest.shotcrete.api.ShotcreteMode;
 import ohiro.nest.shotcrete.command.ShotcreteCommandHandler;
@@ -78,7 +80,14 @@ public class ShotcretePlugin extends JavaPlugin implements ShotcreteAPI {
         protection = new ProtectionService(
                 new BukkitProtectionWorld(this, taskScheduler), modes, actions);
         commands = new ShotcreteCommandHandler(new BukkitServerView(getServer()), modes,
-                this::setMode, messageManager, localeManager);
+                this::setMode, messageManager, localeManager, () -> {
+                    String failed = findUnreadable(platform);
+                    if (failed != null) return failed;
+                    saveDefaultConfig();
+                    reloadConfig();
+                    messageManager.reload(getConfig().getString("language", "auto"));
+                    return null;
+                });
 
         getServer().getPluginManager().registerEvents(new PlayerActionTracker(actions), this);
         getServer().getPluginManager().registerEvents(
@@ -110,6 +119,21 @@ public class ShotcretePlugin extends JavaPlugin implements ShotcreteAPI {
         if (messageManager != null) {
             getLogger().info(messageManager.get(messageManager.getServerLocale(), "plugin.disabled"));
         }
+    }
+
+    private static String findUnreadable(Platform platform) {
+        File[] files = platform.dataFolder().listFiles((dir, name) -> name.equals("config.yml")
+                || name.startsWith("messages_") && name.endsWith(".yml"));
+        if (files == null) return null;
+        for (File file : files) {
+            try {
+                platform.loadYamlStrict(file);
+            } catch (IOException e) {
+                platform.logger().warning(file.getName() + ": " + e.getMessage());
+                return file.getName();
+            }
+        }
+        return null;
     }
 
     @Override

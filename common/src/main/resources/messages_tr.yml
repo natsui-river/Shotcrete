@@ -1,6 +1,6 @@
 # Shotcrete - Türkçe
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete etkinleştirildi."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&a{player} için Shotcrete {mode} olarak ayarlandı."
+
+reload:
+  done: "&aYeniden yüklendi."
+  failed: "&c{file} okunamadı. Hiçbir şey değiştirilmedi."

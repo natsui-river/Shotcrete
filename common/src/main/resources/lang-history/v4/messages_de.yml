@@ -1,0 +1,33 @@
+# Shotcrete - Deutsche Nachrichtendefinitionen
+
+lang-version: 4
+
+plugin:
+  enabled: "Shotcrete wurde aktiviert."
+  disabled: "Shotcrete wurde deaktiviert."
+
+toggle:
+  enabled:           "&aShotcrete aktiviert. Sand und Kies werden nicht mehr fallen."
+  disabled:          "&cShotcrete deaktiviert. Sand und Kies fallen wieder normal."
+  advanced_enabled:  "&aErweiterter Shotcrete-Modus aktiviert. Sand, Kies, Ambosse, Drachenei, Trockenbeton und Gerüst werden nicht mehr fallen."
+  advanced_disabled: "&cErweiterter Shotcrete-Modus deaktiviert. Blöcke fallen wieder normal."
+
+lang:
+  set:      "&aSprache gesetzt: &f{locale}"
+  reset:    "&aSprache auf automatische Erkennung zurückgesetzt."
+  invalid:  "&cNicht unterstützte Sprache: &f{locale}"
+  usage:    "&eVerwendung: /shotcrete lang <Code|reset>"
+  list:     "&eVerfügbare Sprachen: &f{list}"
+  current: "&eAktuelle Sprache: &f{locale} &7({source})"
+  auto: "automatisch"
+  manual: "manuell"
+
+error:
+  specify_player: "&cBitte gib einen Spieler an."
+  player_not_found: "&cSpieler nicht gefunden: &f{player}"
+  no_permission: "&cDazu fehlt dir die Berechtigung."
+  player_only: "&cDieser Befehl kann nur von Spielern ausgeführt werden."
+  unknown_sub: "&cUnbekannter Unterbefehl. Verwendung: /shotcrete [on|off|advanced|lang <Code|reset>]"
+
+other:
+  set: "&aShotcrete für {player} auf {mode} gesetzt."

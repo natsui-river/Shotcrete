@@ -1,6 +1,6 @@
 # Shotcrete - Hrvatski
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete je omogućen."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete za igrača {player} postavljen na {mode}."
+
+reload:
+  done: "&aPonovno učitano."
+  failed: "&cNije moguće pročitati {file}. Ništa nije promijenjeno."

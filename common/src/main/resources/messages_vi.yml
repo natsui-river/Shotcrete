@@ -1,6 +1,6 @@
 # Shotcrete - Tiếng Việt
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Đã bật Shotcrete."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aĐã đặt Shotcrete của {player} thành {mode}."
+
+reload:
+  done: "&aĐã tải lại."
+  failed: "&cKhông thể đọc {file}. Không có gì thay đổi."

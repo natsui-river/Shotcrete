@@ -1,6 +1,6 @@
 # Shotcrete - Malti
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete ġie attivat."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete għal {player} ġie ssettjat għal {mode}."
+
+reload:
+  done: "&aReġa' ġie mgħobbi."
+  failed: "&cMa setax jinqara {file}. Xejn ma nbidel."

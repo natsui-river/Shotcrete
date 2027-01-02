@@ -1,6 +1,6 @@
 # Shotcrete - ไทย
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "เปิดใช้งาน Shotcrete แล้ว"
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aตั้งค่า Shotcrete ของ {player} เป็น {mode} แล้ว"
+
+reload:
+  done: "&aโหลดใหม่แล้ว"
+  failed: "&cไม่สามารถอ่าน {file} ได้ ไม่มีการเปลี่ยนแปลงใดๆ"

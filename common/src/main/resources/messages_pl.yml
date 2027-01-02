@@ -1,6 +1,6 @@
 # Shotcrete - Polski
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Wtyczka Shotcrete została włączona."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aUstawiono Shotcrete gracza {player} na {mode}."
+
+reload:
+  done: "&aPrzeładowano."
+  failed: "&cNie można odczytać {file}. Nic nie zostało zmienione."

@@ -1,6 +1,6 @@
 # Shotcrete - Български
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete беше включен."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete за {player} е зададен на {mode}."
+
+reload:
+  done: "&aПрезареждането приключи."
+  failed: "&c{file} не може да бъде прочетен. Нищо не е променено."

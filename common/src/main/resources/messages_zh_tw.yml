@@ -1,6 +1,6 @@
 # Shotcrete - 中文（繁體）
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete 已啟用。"
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&a已將 {player} 的 Shotcrete 設定為 {mode}。"
+
+reload:
+  done: "&a已重新載入。"
+  failed: "&c無法讀取 {file}。未做任何變更。"

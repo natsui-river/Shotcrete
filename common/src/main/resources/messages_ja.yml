@@ -1,6 +1,6 @@
 # Shotcrete - 日本語メッセージ定義
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcreteが有効になりました。"
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&a{player} の Shotcrete を {mode} にしました。"
+
+reload:
+  done: "&a再読み込みしました。"
+  failed: "&c{file} を読み込めません。何も変更していません。"

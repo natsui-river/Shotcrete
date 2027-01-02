@@ -1,6 +1,6 @@
 # Shotcrete - Deutsche Nachrichtendefinitionen
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete wurde aktiviert."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete für {player} auf {mode} gesetzt."
+
+reload:
+  done: "&aNeu geladen."
+  failed: "&c{file} konnte nicht gelesen werden. Nichts wurde geändert."

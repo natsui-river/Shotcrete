@@ -1,0 +1,33 @@
+# Shotcrete - Definição de mensagens em português
+
+lang-version: 4
+
+plugin:
+  enabled: "Shotcrete foi ativado."
+  disabled: "Shotcrete foi desativado."
+
+toggle:
+  enabled:           "&aShotcrete ativado. Areia e cascalho não cairão mais."
+  disabled:          "&cShotcrete desativado. Areia e cascalho cairão normalmente."
+  advanced_enabled:  "&aShotcrete avançado ativado. Areia, cascalho, bigornas, ovo de dragão, cimento e andaimes não cairão mais."
+  advanced_disabled: "&cShotcrete avançado desativado. Os blocos cairão normalmente."
+
+lang:
+  set:      "&aIdioma definido: &f{locale}"
+  reset:    "&aIdioma redefinido para detecção automática."
+  invalid:  "&cIdioma não suportado: &f{locale}"
+  usage:    "&eUso: /shotcrete lang <código|reset>"
+  list:     "&eIdiomas disponíveis: &f{list}"
+  current: "&eIdioma atual: &f{locale} &7({source})"
+  auto: "automático"
+  manual: "manual"
+
+error:
+  specify_player: "&cEspecifique um jogador."
+  player_not_found: "&cJogador não encontrado: &f{player}"
+  no_permission: "&cVocê não tem permissão."
+  player_only: "&cEste comando só pode ser executado por jogadores."
+  unknown_sub: "&cSubcomando desconhecido. Uso: /shotcrete [on|off|advanced|lang <código|reset>]"
+
+other:
+  set: "&aShotcrete de {player} definido como {mode}."

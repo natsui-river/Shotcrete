@@ -1,6 +1,6 @@
 # Shotcrete - Nederlands
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete is ingeschakeld."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete voor {player} is ingesteld op {mode}."
+
+reload:
+  done: "&aOpnieuw geladen."
+  failed: "&cKan {file} niet lezen. Er is niets gewijzigd."

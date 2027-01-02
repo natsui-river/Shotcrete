@@ -1,6 +1,6 @@
 # Shotcrete - Íslenska
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete hefur verið virkjað."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete fyrir {player} var stillt á {mode}."
+
+reload:
+  done: "&aEndurhlaðið."
+  failed: "&cEkki tókst að lesa {file}. Engu var breytt."

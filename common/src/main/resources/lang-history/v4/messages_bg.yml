@@ -1,0 +1,33 @@
+# Shotcrete - Български
+
+lang-version: 4
+
+plugin:
+  enabled: "Shotcrete беше включен."
+  disabled: "Shotcrete беше изключен."
+
+toggle:
+  enabled:           "&aShotcrete е включен. Пясъкът и чакълът вече няма да падат."
+  disabled:          "&cShotcrete е изключен. Пясъкът и чакълът ще падат нормално."
+  advanced_enabled:  "&aРазширеният Shotcrete е включен. Пясък, чакъл, наковални, драконови яйца, цимент и скелета вече няма да падат."
+  advanced_disabled: "&cРазширеният Shotcrete е изключен. Блоковете ще падат нормално."
+
+lang:
+  set:      "&aЕзикът е зададен на: &f{locale}"
+  reset:    "&aЕзикът е върнат към автоматично разпознаване."
+  invalid:  "&cНеподдържан език: &f{locale}"
+  usage:    "&eУпотреба: /shotcrete lang <код|reset>"
+  list:     "&eНалични езици: &f{list}"
+  current: "&eТекущ език: &f{locale} &7({source})"
+  auto: "автоматично"
+  manual: "ръчно"
+
+error:
+  specify_player: "&cПосочете играч."
+  player_not_found: "&cИграчът не е намерен: &f{player}"
+  no_permission: "&cНямате разрешение."
+  player_only: "&cТази команда може да се използва само от играчи."
+  unknown_sub: "&cНепозната подкоманда. Употреба: /shotcrete [on|off|advanced|lang <код|reset>]"
+
+other:
+  set: "&aShotcrete за {player} е зададен на {mode}."

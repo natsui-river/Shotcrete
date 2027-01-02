@@ -1,6 +1,6 @@
 # Shotcrete - Gaeilge
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Cumasaíodh Shotcrete."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aSocraíodh Shotcrete do {player} go {mode}."
+
+reload:
+  done: "&aAthlódáladh é."
+  failed: "&cNíorbh fhéidir {file} a léamh. Níor athraíodh aon rud."

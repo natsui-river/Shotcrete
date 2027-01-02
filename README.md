@@ -31,12 +31,14 @@ A lightweight SpigotMC plugin that allows players to place sand and gravel in mi
 * `/shotcrete lang` – Displays the current language setting, its source (manual/automatic), and the available languages.
 * `/shotcrete lang <code>` – Changes your language (e.g. `ja`, `en`, `zh_tw`; see the list under Multilingual Support, or use a custom one).
 * `/shotcrete lang reset` – Clears the manual language setting and reverts to automatic detection.
+* `/shotcrete reload` – Reloads `config.yml` and the language files. Nothing changes if one of them cannot be read. Can also be used from the console.
 
 The console and command blocks can use `on`, `off`, and `advanced` by specifying a player. Selectors such as `@p` are supported.
 
 ## **Permissions**
 
 * `shotcrete.use` – Allows using `/shotcrete` (everyone by default).
+* `shotcrete.admin` – Allows using `reload` (OP by default).
 * `shotcrete.others` – Allows changing other players' settings (OP by default).
 
 ## **Developer API**

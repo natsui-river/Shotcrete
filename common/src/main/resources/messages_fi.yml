@@ -1,6 +1,6 @@
 # Shotcrete - Suomi
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete on otettu käyttöön."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aPelaajan {player} Shotcrete-tilaksi asetettiin {mode}."
+
+reload:
+  done: "&aLadattu uudelleen."
+  failed: "&cTiedostoa {file} ei voitu lukea. Mitään ei muutettu."

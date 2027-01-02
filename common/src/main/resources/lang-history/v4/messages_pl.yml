@@ -1,0 +1,33 @@
+# Shotcrete - Polski
+
+lang-version: 4
+
+plugin:
+  enabled: "Wtyczka Shotcrete została włączona."
+  disabled: "Wtyczka Shotcrete została wyłączona."
+
+toggle:
+  enabled:           "&aShotcrete włączony. Piasek i żwir nie będą już spadać."
+  disabled:          "&cShotcrete wyłączony. Piasek i żwir będą spadać normalnie."
+  advanced_enabled:  "&aZaawansowany Shotcrete włączony. Piasek, żwir, kowadła, smocze jaja, cement i rusztowania nie będą już spadać."
+  advanced_disabled: "&cZaawansowany Shotcrete wyłączony. Bloki będą spadać normalnie."
+
+lang:
+  set:      "&aUstawiono język: &f{locale}"
+  reset:    "&aPrzywrócono automatyczne wykrywanie języka."
+  invalid:  "&cNieobsługiwany język: &f{locale}"
+  usage:    "&eUżycie: /shotcrete lang <kod|reset>"
+  list:     "&eDostępne języki: &f{list}"
+  current: "&eBieżący język: &f{locale} &7({source})"
+  auto: "automatycznie"
+  manual: "ręcznie"
+
+error:
+  specify_player: "&cPodaj gracza."
+  player_not_found: "&cNie znaleziono gracza: &f{player}"
+  no_permission: "&cNie masz uprawnień."
+  player_only: "&cTej komendy mogą używać tylko gracze."
+  unknown_sub: "&cNieznana podkomenda. Użycie: /shotcrete [on|off|advanced|lang <kod|reset>]"
+
+other:
+  set: "&aUstawiono Shotcrete gracza {player} na {mode}."

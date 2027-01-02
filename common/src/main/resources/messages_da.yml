@@ -1,6 +1,6 @@
 # Shotcrete - Dansk
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete er blevet aktiveret."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete for {player} er sat til {mode}."
+
+reload:
+  done: "&aGenindlæst."
+  failed: "&cKunne ikke læse {file}. Intet blev ændret."

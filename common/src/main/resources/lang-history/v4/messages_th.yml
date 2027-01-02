@@ -1,0 +1,33 @@
+# Shotcrete - ไทย
+
+lang-version: 4
+
+plugin:
+  enabled: "เปิดใช้งาน Shotcrete แล้ว"
+  disabled: "ปิดใช้งาน Shotcrete แล้ว"
+
+toggle:
+  enabled:           "&aเปิด Shotcrete แล้ว ทรายและกรวดจะไม่ร่วงอีก"
+  disabled:          "&cปิด Shotcrete แล้ว ทรายและกรวดจะร่วงตามปกติ"
+  advanced_enabled:  "&aเปิด Shotcrete ขั้นสูงแล้ว ทราย กรวด ทั่ง ไข่มังกร ผงคอนกรีต และนั่งร้านจะไม่ร่วงอีก"
+  advanced_disabled: "&cปิด Shotcrete ขั้นสูงแล้ว บล็อกจะร่วงตามปกติ"
+
+lang:
+  set:      "&aตั้งค่าภาษาเป็น: &f{locale}"
+  reset:    "&aรีเซ็ตภาษาเป็นการตรวจหาอัตโนมัติแล้ว"
+  invalid:  "&cไม่รองรับภาษานี้: &f{locale}"
+  usage:    "&eวิธีใช้: /shotcrete lang <รหัส|reset>"
+  list:     "&eภาษาที่ใช้ได้: &f{list}"
+  current: "&eภาษาปัจจุบัน: &f{locale} &7({source})"
+  auto: "อัตโนมัติ"
+  manual: "กำหนดเอง"
+
+error:
+  specify_player: "&cกรุณาระบุผู้เล่น"
+  player_not_found: "&cไม่พบผู้เล่น: &f{player}"
+  no_permission: "&cคุณไม่มีสิทธิ์"
+  player_only: "&cคำสั่งนี้ใช้ได้เฉพาะผู้เล่นเท่านั้น"
+  unknown_sub: "&cไม่รู้จักคำสั่งย่อย วิธีใช้: /shotcrete [on|off|advanced|lang <รหัส|reset>]"
+
+other:
+  set: "&aตั้งค่า Shotcrete ของ {player} เป็น {mode} แล้ว"

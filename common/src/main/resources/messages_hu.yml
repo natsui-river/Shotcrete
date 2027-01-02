@@ -1,6 +1,6 @@
 # Shotcrete - Magyar
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "A(z) Shotcrete bekapcsolva."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&a{player} Shotcrete beállítása: {mode}."
+
+reload:
+  done: "&aÚjratöltve."
+  failed: "&cA(z) {file} nem olvasható. Semmi sem változott."

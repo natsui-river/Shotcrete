@@ -1,6 +1,6 @@
 # Shotcrete - Latviešu
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete ir ieslēgts."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aSpēlētājam {player} Shotcrete iestatīts: {mode}."
+
+reload:
+  done: "&aPārlādēts."
+  failed: "&cNeizdevās nolasīt {file}. Nekas netika mainīts."

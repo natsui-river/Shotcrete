@@ -1,6 +1,6 @@
 # Shotcrete - 한국어 메시지 정의
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete가 활성화되었습니다."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&a{player}의 Shotcrete를 {mode}(으)로 설정했습니다."
+
+reload:
+  done: "&a다시 불러왔습니다."
+  failed: "&c{file}을(를) 읽을 수 없습니다. 아무것도 변경되지 않았습니다."

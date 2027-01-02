@@ -24,9 +24,13 @@ public class ShotcreteCommandHandler {
     private final MessageManager messages;
     private final PlayerLocaleManager locales;
 
+    private final java.util.function.Supplier<String> reloader;
+
     public ShotcreteCommandHandler(ServerView server, ModeManager modes,
                                    BiConsumer<UUID, ShotcreteMode> modeSetter,
-                                   MessageManager messages, PlayerLocaleManager locales) {
+                                   MessageManager messages, PlayerLocaleManager locales,
+                                   java.util.function.Supplier<String> reloader) {
+        this.reloader = reloader;
         this.server = server;
         this.modes = modes;
         this.modeSetter = modeSetter;
@@ -36,6 +40,11 @@ public class ShotcreteCommandHandler {
 
     public void execute(CommandActor sender, String[] args) {
         String sub = args.length == 0 ? "" : args[0].toLowerCase(Locale.ROOT);
+
+        if (sub.equals("reload")) {
+            handleReload(sender);
+            return;
+        }
 
         if (sub.equals("on") || sub.equals("off") || (sub.equals("advanced") && args.length >= 2)) {
             handleSetCommand(sender, sub, args);
@@ -60,6 +69,16 @@ public class ShotcreteCommandHandler {
         } else {
             player.sendMessage(message(player, "error.unknown_sub"));
         }
+    }
+
+    private void handleReload(CommandActor sender) {
+        if (!sender.hasPermission("shotcrete.admin")) {
+            sender.sendMessage(message(sender, "error.no_permission"));
+            return;
+        }
+        String failed = reloader.get();
+        sender.sendMessage(failed == null ? message(sender, "reload.done")
+                : message(sender, "reload.failed", "file", failed));
     }
 
     private void handleSetCommand(CommandActor sender, String sub, String[] args) {
@@ -148,6 +167,7 @@ public class ShotcreteCommandHandler {
         List<String> completions = new ArrayList<>();
         if (args.length == 1) {
             partial(args[0], Arrays.asList("advanced", "lang", "off", "on"), completions);
+            if (sender.hasPermission("shotcrete.admin")) partial(args[0], Arrays.asList("reload"), completions);
         } else if (args.length == 2 && args[0].equalsIgnoreCase("lang")) {
             List<String> options = new ArrayList<>(messages.getAvailableLocales());
             options.add("reset");

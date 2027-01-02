@@ -1,6 +1,6 @@
 # Shotcrete - Română
 
-lang-version: 4
+lang-version: 5
 
 plugin:
   enabled: "Shotcrete a fost activat."
@@ -31,3 +31,7 @@ error:
 
 other:
   set: "&aShotcrete pentru {player} a fost setat la {mode}."
+
+reload:
+  done: "&aReîncărcat."
+  failed: "&cNu s-a putut citi {file}. Nu s-a modificat nimic."
